@@ -1,0 +1,24 @@
+{
+	"$schema": "../schema/app.schema.json",
+	"slug": "cofellow",
+	"name": "CoFellow",
+	"author": "xmengnet",
+	"kind": "native",
+	"platforms": ["win", "linux", "mac"],
+	"group": "agents",
+	"url": "https://github.com/xmengnet/CoFellow",
+	"repo": "xmengnet/CoFellow",
+	"summary": {
+		"en": "A pure-Go AI coding partner with a native MyGo desktop UI and phone companion for remote review and control.",
+		"zh-CN": "纯 Go 的 AI 编程伙伴，原生 MyGo 桌面界面，并支持手机远控。"
+	},
+	"description": {
+		"en": "CoFellow runs parallel coding sessions in a native MyGo desktop client, with tool approvals, file diffs, a terminal and streaming Markdown. Pair your phone to review and steer the same workspace remotely, and keep the agent running on your desk. Built with CGO disabled.",
+		"zh-CN": "CoFellow 在原生 MyGo 桌面客户端中运行并行编程会话，支持工具审批、文件 Diff、终端和流式 Markdown。配对手机后可以远程查看并操控同一个工作区，让 Agent 继续留在桌面上运行。使用 CGO_ENABLED=0 构建。"
+	},
+	"icon": {
+		"file": "cofellow.webp"
+	},
+	"screenshot": "cofellow.webp",
+	"added": "2026-12-18T10:24:19Z"
+}
